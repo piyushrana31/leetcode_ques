@@ -455,4 +455,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/piyushrana31/leetcode_ques/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/piyushrana31/leetcode_ques/tree/master/0701-insert-into-a-binary-search-tree) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/piyushrana31/leetcode_ques/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
+## Database
+|  |
+| ------- |
+| [1757-recyclable-and-low-fat-products](https://github.com/piyushrana31/leetcode_ques/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
